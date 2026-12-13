@@ -25,7 +25,10 @@ nav a.btn{color:#161616!important}
 .trust-item,.diag-q{border-color:#ffd9c7}
 #acreditacion,#proceso,#cotizar{background:#ffeee6;max-width:1340px;border-radius:40px 8px;padding-top:40px;padding-bottom:40px}
 .risk-modal-overlay,#avs-cookie-modal-overlay{background:rgba(22,22,22,.82)}
-footer{background:#0B2447;color:#fff;border-top:4px solid #FF7A00}
+footer{background:#161616;color:#fff;border-top:0;position:relative;margin-top:130px}
+footer::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:60px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath fill='%23ffb796' d='M0 22C300-10 600 50 900 24S1300 0 1440 14V60H0Z'/%3E%3Cpath fill='%23fe5f04' d='M0 34C300 6 620 60 920 36S1300 14 1440 28V60H0Z'/%3E%3Cpath fill='%23161616' d='M0 48C320 24 640 66 940 50S1300 32 1440 42V60H0Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.footer-links a{color:#fff!important}
+.footer-links a:hover{color:#fe5f04!important}
 .risk-floating-btn{color:#fff}
 
 /* Tabletas y celulares: imagen arriba, texto debajo */
@@ -45,3 +48,17 @@ footer{background:#0B2447;color:#fff;border-top:4px solid #FF7A00}
 }
 @media(min-width:1101px) and (max-height:800px){.hero .badge-onac,.hero .hero-note{display:none}}
 @media(min-width:1400px){.nav-container{max-width:1500px}nav a{white-space:nowrap}}
+
+/* Botón "Entendido" del aviso de privacidad */
+#btnAcceptPrivacy{background:var(--accent)!important;color:#161616}
+
+/* Teléfono: foto más grande, sin el espacio en blanco */
+@media(max-width:600px){
+ .nav-container{padding:10px 14px}
+ .logo-text{font-size:.82rem}
+ .logo-text span{font-size:.66rem}
+ .hero{background-size:auto 90vw;padding:calc(90vw + 16px) 18px 70px}
+ .badge-onac{font-size:.7rem;padding:5px 10px;margin-bottom:10px}
+ .hero h1{font-size:1.45rem}
+ .hero p{font-size:.93rem}
+}
