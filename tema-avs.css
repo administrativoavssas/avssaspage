@@ -1,0 +1,41 @@
+/* Tema AV.S: naranja, durazno, blanco y negro (colores de la portada) */
+:root{--primary:#161616;--secondary:#3a2a22;--accent:#fe5f04;--accent-hover:#b84300;--light:#fff8f4;--dark:#222;--peach:#ffb796}
+
+header{border-bottom:4px solid var(--accent)}
+.btn{background:var(--accent);color:#161616}
+.btn:hover{background:var(--peach);color:#161616}
+nav a.btn{color:#161616!important}
+.btn-wa,.btn-wa:hover{color:#fff}
+.btn-wa{background:var(--whatsapp)}
+.btn-wa:hover{background:var(--whatsapp-hover)}
+
+/* Portada: el texto va en el espacio blanco de la imagen */
+.hero{max-width:1600px!important;margin:0 auto!important;aspect-ratio:1344/756;background:#fff url("portada-avs.jpeg") center/100% 100% no-repeat;color:#161616;text-align:left;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:9% 61% 15% 3%}
+.hero h1{color:#161616;font-size:clamp(1.4rem,2.2vw,2.3rem);margin:0 0 .6em;line-height:1.15}
+.hero p{color:#333;font-size:clamp(.85rem,1.15vw,1.15rem);margin:0 0 1.1em}
+.hero-actions{justify-content:flex-start;gap:10px}
+.hero .btn{padding:.65em 1.2em;font-size:clamp(.85rem,1.05vw,1rem)}
+.badge-onac{background:#fff;border:2px solid var(--accent);color:#161616;font-size:.8rem;padding:5px 12px;margin-bottom:14px}
+.btn-outline{border:2px solid #161616;background:#fff;color:#161616}
+.btn-outline:hover{background:#161616;color:#fff}
+.hero .hero-note{color:#333;margin:12px 0 0}
+
+/* Resto de la página */
+.tag,.tag.neutral{background:#ffe3d5;color:#8f3400}
+.trust-item,.diag-q{border-color:#ffd9c7}
+#acreditacion,#proceso,#cotizar{background:#ffeee6;max-width:1340px;border-radius:40px 8px;padding-top:40px;padding-bottom:40px}
+.risk-modal-overlay,#avs-cookie-modal-overlay{background:rgba(22,22,22,.82)}
+footer{background:var(--accent);color:#161616;border-top:12px solid var(--peach);border-radius:50% 50% 0 0/40px 40px 0 0}
+footer p{opacity:1}
+.footer-links a{color:#161616;font-weight:600;opacity:1}
+.footer-links a:hover{color:#fff}
+.risk-floating-btn{color:#fff}
+
+/* Tabletas y celulares: imagen arriba, texto debajo */
+@media(max-width:1100px){
+ .hero{aspect-ratio:auto;background-size:auto clamp(240px,48vw,520px);background-position:right top;padding:calc(clamp(240px,48vw,520px) + 20px) 20px 80px;text-align:center;align-items:center}
+ .hero h1{font-size:clamp(1.6rem,4vw,2.3rem)}
+ .hero p{font-size:1rem}
+ .hero-actions{justify-content:center;width:100%}
+}
+@media(min-width:1101px) and (max-width:1300px){.hero .badge-onac,.hero .hero-note{display:none}}
