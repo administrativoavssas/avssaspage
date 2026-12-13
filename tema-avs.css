@@ -25,10 +25,7 @@ nav a.btn{color:#161616!important}
 .trust-item,.diag-q{border-color:#ffd9c7}
 #acreditacion,#proceso,#cotizar{background:#ffeee6;max-width:1340px;border-radius:40px 8px;padding-top:40px;padding-bottom:40px}
 .risk-modal-overlay,#avs-cookie-modal-overlay{background:rgba(22,22,22,.82)}
-footer{background:var(--accent);color:#161616;border-top:12px solid var(--peach);border-radius:50% 50% 0 0/40px 40px 0 0}
-footer p{opacity:1}
-.footer-links a{color:#161616;font-weight:600;opacity:1}
-.footer-links a:hover{color:#fff}
+footer{background:#0B2447;color:#fff;border-top:4px solid #FF7A00}
 .risk-floating-btn{color:#fff}
 
 /* Tabletas y celulares: imagen arriba, texto debajo */
@@ -39,3 +36,12 @@ footer p{opacity:1}
  .hero-actions{justify-content:center;width:100%}
 }
 @media(min-width:1101px) and (max-width:1300px){.hero .badge-onac,.hero .hero-note{display:none}}
+
+/* Computador: la portada completa cabe en la pantalla */
+@media(min-width:1101px){
+ .hero{--w:min(100vw - 20px, max(1000px, (100vh - 130px) * 1.7778), 1500px);width:var(--w);max-width:var(--w)!important;padding:calc(var(--w)*.09) calc(var(--w)*.61) calc(var(--w)*.14) calc(var(--w)*.035)}
+ .hero h1{font-size:calc(var(--w)*.022)}
+ .hero p{font-size:max(.85rem, var(--w)*.0112)}
+}
+@media(min-width:1101px) and (max-height:800px){.hero .badge-onac,.hero .hero-note{display:none}}
+@media(min-width:1400px){.nav-container{max-width:1500px}nav a{white-space:nowrap}}
